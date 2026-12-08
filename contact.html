@@ -57,7 +57,7 @@ gtag('config', 'G-CZKM8BCJ7R');
 
 <section style="border-bottom:none">
   <div class="wrap">
-    <form class="intake" id="contactForm" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
+    <form class="intake" id="contactForm" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
       <input type="hidden" name="_subject" value="Powered By RockLan One: Contact Message">
       <div class="hp"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
       <div class="frow">
@@ -119,7 +119,7 @@ gtag('config', 'G-CZKM8BCJ7R');
     msg.className = 'form-msg';
     msg.textContent = '';
     postForm(WORKER_URL, new FormData(form))
-      .catch(function () { return postForm(form.action, new FormData(form)); })
+      .catch(function (err) { throw err; })
       .then(function () {
         form.reset();
         msg.className = 'form-msg ok';
