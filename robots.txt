@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.poweredbyrocklanone.com/sitemap.xml
