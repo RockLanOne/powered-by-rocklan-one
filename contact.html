@@ -79,6 +79,7 @@ gtag('config', 'G-CZKM8BCJ7R');
         <textarea id="cmsg" name="Message" required></textarea>
       </div>
       <p style="font-size:14px;color:var(--muted);margin:6px 0 20px">We use your message only to respond to you. See our <a href="/privacy" style="color:var(--red)">Privacy Policy</a> and <a href="/terms" style="color:var(--red)">Terms</a>.</p>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
       <button class="btn" type="submit" id="contactBtn">Send Message</button>
       <div class="form-msg" id="contactMsg" role="status"></div>
     </form>
@@ -136,5 +137,6 @@ gtag('config', 'G-CZKM8BCJ7R');
 })();
 </script>
 <script src="/menu.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
