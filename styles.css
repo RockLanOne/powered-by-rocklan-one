@@ -10,6 +10,7 @@ a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);font-size:20px;line-height:1;padding:9px 13px;cursor:pointer;border-radius:2px}
 .brand{font-weight:900;letter-spacing:.06em;font-size:17px;text-transform:uppercase;text-decoration:none;line-height:1.15}
 .brand span{color:var(--red)}
 .nav-links{display:flex;gap:28px;align-items:center}
@@ -63,7 +64,12 @@ footer .fcopy{margin-top:26px;color:#5c5954;font-size:12px}
   .grid2{grid-template-columns:1fr}
   .feat-row{grid-template-columns:44px 1fr}
   .feat-row p{grid-column:2}
-  .nav-links a:not(.btn){display:none}
+  .nav{flex-wrap:wrap}
+  .menu-btn{display:block}
+  .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:10px 0 6px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 2px;border-top:1px solid var(--line)}
+  .nav-links a.btn{text-align:center;margin-top:10px}
   .hero{padding:64px 0 56px}
   section{padding:60px 0}
 }
