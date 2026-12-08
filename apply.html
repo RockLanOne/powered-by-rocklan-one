@@ -41,6 +41,7 @@ gtag('config', 'G-CZKM8BCJ7R');
       <a href="/about">About</a>
       <a href="/services">Services</a>
       <a href="/contact">Contact</a>
+      <a href="/faq">FAQ</a>
       <a class="btn" href="/apply">Apply Now</a>
     </nav>
   </div>
@@ -59,6 +60,14 @@ gtag('config', 'G-CZKM8BCJ7R');
     <form class="intake" id="applyForm" action="https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682" method="POST">
       <input type="hidden" name="_subject" value="Powered By RockLan One: Distribution Application">
       <div class="hp"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+      <div class="field">
+        <label>I Am Applying As *</label>
+        <div class="radios">
+          <label><input type="radio" name="Applicant Type" value="Artist" required> Artist</label>
+          <label><input type="radio" name="Applicant Type" value="Manager"> Manager</label>
+          <label><input type="radio" name="Applicant Type" value="Label"> Label</label>
+        </div>
+      </div>
       <div class="frow">
         <div class="field">
           <label for="artist">Artist Name *</label>
@@ -81,8 +90,8 @@ gtag('config', 'G-CZKM8BCJ7R');
       </div>
       <div class="frow">
         <div class="field">
-          <label for="ig">Instagram *</label>
-          <input id="ig" type="text" name="Instagram" placeholder="@yourhandle" required>
+          <label for="ig">Instagram or Other Profile</label>
+          <input id="ig" type="text" name="Instagram" placeholder="@yourhandle or profile link">
         </div>
         <div class="field">
           <label for="site">Website</label>
@@ -111,12 +120,20 @@ gtag('config', 'G-CZKM8BCJ7R');
         </div>
       </div>
       <div class="field">
+        <label for="next">Next Planned Release Date</label>
+        <input id="next" type="text" name="Next Planned Release Date" placeholder="If known, for example March 2027">
+      </div>
+      <div class="field">
         <label for="link">Music Link *</label>
-        <input id="link" type="text" name="Music Link" placeholder="Spotify, Apple Music, SoundCloud or YouTube" required>
+        <input id="link" type="text" name="Music Link" placeholder="Released links or private listening links (SoundCloud, Dropbox, Disco)" required>
       </div>
       <div class="field">
         <label for="msg">What are you looking for from distribution? *</label>
         <textarea id="msg" name="Message" required></textarea>
+      </div>
+      <div class="body-copy" style="margin:6px 0 22px">
+        <p><strong>What happens next:</strong> our team reviews every application. If your project fits the roster, we reply by email with the next steps and the full commercial terms for your plan before anything is signed. If it is not a fit right now, we still reply and let you know.</p>
+        <p style="font-size:14px">We use the information on this form only to review your application and contact you about it. We do not sell your information. See our <a href="/privacy" style="color:var(--red)">Privacy Policy</a> and <a href="/terms" style="color:var(--red)">Terms</a>.</p>
       </div>
       <button class="btn" type="submit" id="applyBtn">Submit Application</button>
       <div class="form-msg" id="applyMsg" role="status"></div>
