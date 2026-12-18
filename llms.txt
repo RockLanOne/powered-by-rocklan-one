@@ -6,8 +6,10 @@ Powered By RockLan One is a music distribution label and label services company,
 - Home: https://www.poweredbyrocklanone.com/
 - About: https://www.poweredbyrocklanone.com/about
 - Services: https://www.poweredbyrocklanone.com/services
+- How it works: https://www.poweredbyrocklanone.com/how-it-works
 - Apply for distribution: https://www.poweredbyrocklanone.com/apply
 - Contact: https://www.poweredbyrocklanone.com/contact
+- FAQ: https://www.poweredbyrocklanone.com/faq
 
 ## Contact
 - Email: Info@RockLanOne.com
