@@ -1,1 +1,19 @@
-# Redirects for Powered By RockLan One. The non-www to www redirect is handled at the zone level.
+/plans /plans/ 301
+/services /services/ 301
+/how-it-works /how-it-works/ 301
+/about /about/ 301
+/apply /apply/ 301
+/contact /contact/ 301
+/support /support/ 301
+/faq /faq/ 301
+/portal /portal/ 301
+/privacy /privacy/ 301
+/terms /terms/ 301
+/about.html /about/ 301
+/services.html /services/ 301
+/how-it-works.html /how-it-works/ 301
+/apply.html /apply/ 301
+/contact.html /contact/ 301
+/faq.html /faq/ 301
+/privacy.html /privacy/ 301
+/terms.html /terms/ 301

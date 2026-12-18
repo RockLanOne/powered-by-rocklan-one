@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.poweredbyrocklanone.com/</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/about</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/services</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/how-it-works</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/apply</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/contact</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/faq</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/privacy</loc></url>
-  <url><loc>https://www.poweredbyrocklanone.com/terms</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/plans/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/services/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/how-it-works/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/about/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/apply/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/contact/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/support/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/faq/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/portal/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/privacy/</loc></url>
+  <url><loc>https://www.poweredbyrocklanone.com/terms/</loc></url>
 </urlset>
